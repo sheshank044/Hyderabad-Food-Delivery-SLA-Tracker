@@ -33,4 +33,5 @@ Files in This Repository
 • bottleneck_analysis.sql — T-SQL script using chained CTEs and DENSE_RANK() to isolate peak bottleneck hours.
 • dashboard_1_preview.png — Power BI dashboard screenshot.
 • zone_sla_performance.png & hourly_latency_trend.png — Exploratory Seaborn visualizations.
+
 Note on zone_sla_performance.png: The initial exploratory average-time chart shows all zones sitting below the 30-minute SLA line (peaking at 27.8 minutes) because delays only occur during 3-hour rush windows and 24-hour daily averages wash them out—which is why the final Power BI dashboard tracks 30-minute SLA breach rate (%) instead.
